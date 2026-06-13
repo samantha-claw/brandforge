@@ -1,0 +1,23 @@
+/* Minimal starter CSS — most styling comes from brand tokens. */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  padding: 0;
+  margin: 0;
+  background: var(--canvas, #fff);
+  color: var(--ink, #111);
+  font-family: var(--font-body, system-ui, sans-serif);
+  line-height: var(--font-body-line-height, 1.5);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}

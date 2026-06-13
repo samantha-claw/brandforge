@@ -1,0 +1,25 @@
+{
+  "name": "brandforge",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Open-source brand-first website builder — multi-tenant ecommerce foundations.",
+  "scripts": {
+    "dev":          "pnpm -r --parallel dev",
+    "build":        "pnpm -r build",
+    "lint":         "pnpm -r lint",
+    "typecheck":    "pnpm -r typecheck",
+    "test":         "pnpm -r test",
+    "clean":        "pnpm -r exec rm -rf node_modules .next dist && rm -rf node_modules"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "devDependencies": {
+    "@types/node":      "^20.11.0",
+    "typescript":       "^5.4.5",
+    "eslint":           "^8.57.0",
+    "prettier":         "^3.2.5",
+    "tsx":              "^4.7.0"
+  }
+}
